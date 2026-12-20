@@ -1,0 +1,82 @@
+﻿body {
+    background: #E3F1F7;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1B3A4B;
+    margin: 0;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 20px;
+}
+h1 {
+    font-size: 30px;
+}
+
+input, select, button {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+    input[type=text] {
+        width: 340px;
+        padding: 6px;
+    }
+
+.btn {
+    padding: 10px 24px;
+    margin: 8px 8px 8px 0;
+    background: #2F7FB0;
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+}
+
+    .btn:disabled {
+        background: #8FA9B8;
+        cursor: not-allowed;
+    }
+
+.error {
+    color: #B00020;
+    font-size: 18px;
+}
+
+select {
+    padding: 4px;
+    min-width: 120px;
+}
+
+.row {
+    display: inline-block;
+    margin-right: 20px;
+    vertical-align: top;
+}
+
+.ok {
+    color: #1B6E2E;
+}
+.orders {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+    .orders th, .orders td {
+        border: 2px solid #2F7FB0;
+        padding: 10px;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    .orders th {
+        background: #BFDDEC;
+    }
+
+    .orders img {
+        display: block;
+        max-width: 200px;
+    }

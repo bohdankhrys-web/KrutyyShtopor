@@ -1,0 +1,18 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Main.master.cs" Inherits="KrutyyShtopor.Main" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>Крутий Штопор</title>
+    <link href="Styles/site.css" rel="stylesheet" />
+    <script src="Scripts/common.js"></script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="page">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

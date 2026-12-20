@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LAB5\\KrutyyShtopor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|c:\\lab5\\krutyyshtopor\\page6.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page6.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page7.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page7.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page7.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page7.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page6.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page6.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page5.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page5.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page5.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page5.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\styles\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:styles\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\page2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:page2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\models\\nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:models\\nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\main.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:main.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|C:\\LAB5\\KrutyyShtopor\\scripts\\common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{502F6297-FE04-4589-91F9-049B75C54DEE}|KrutyyShtopor.csproj|solutionrelative:scripts\\common.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "page6.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page6.aspx.cs",
+              "RelativeDocumentMoniker": "page6.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page6.aspx.cs",
+              "RelativeToolTip": "page6.aspx.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T21:19:16.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "page6.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page6.aspx",
+              "RelativeDocumentMoniker": "page6.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page6.aspx",
+              "RelativeToolTip": "page6.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T21:19:02.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "page5.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page5.aspx.cs",
+              "RelativeDocumentMoniker": "page5.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page5.aspx.cs",
+              "RelativeToolTip": "page5.aspx.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T21:13:42.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "page5.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page5.aspx",
+              "RelativeDocumentMoniker": "page5.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page5.aspx",
+              "RelativeToolTip": "page5.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T21:13:24.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "page4.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page4.aspx.cs",
+              "RelativeDocumentMoniker": "page4.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page4.aspx.cs",
+              "RelativeToolTip": "page4.aspx.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:57:42.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "page4.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page4.aspx",
+              "RelativeDocumentMoniker": "page4.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page4.aspx",
+              "RelativeToolTip": "page4.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T20:57:27.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAuwBIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:46:12.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "page3.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page3.aspx.cs",
+              "RelativeDocumentMoniker": "page3.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page3.aspx.cs",
+              "RelativeToolTip": "page3.aspx.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwGgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:34:26.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-10T16:59:13.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "page2.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page2.aspx.cs",
+              "RelativeDocumentMoniker": "page2.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page2.aspx.cs",
+              "RelativeToolTip": "page2.aspx.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAjwG4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:12:16.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "page7.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page7.aspx.cs",
+              "RelativeDocumentMoniker": "page7.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page7.aspx.cs",
+              "RelativeToolTip": "page7.aspx.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T21:24:41.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "page7.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page7.aspx",
+              "RelativeDocumentMoniker": "page7.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page7.aspx",
+              "RelativeToolTip": "page7.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T21:24:27.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "page3.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page3.aspx",
+              "RelativeDocumentMoniker": "page3.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page3.aspx",
+              "RelativeToolTip": "page3.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T20:34:04.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "page2.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\page2.aspx",
+              "RelativeDocumentMoniker": "page2.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\page2.aspx",
+              "RelativeToolTip": "page2.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-13T20:11:44.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Nav.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Models\\Nav.cs",
+              "RelativeDocumentMoniker": "Models\\Nav.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Models\\Nav.cs",
+              "RelativeToolTip": "Models\\Nav.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T20:09:34.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Default.aspx.cs",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Default.aspx.cs",
+              "RelativeToolTip": "Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T17:38:49.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-10T17:15:49.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Styles\\site.css",
+              "RelativeDocumentMoniker": "Styles\\site.css",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Styles\\site.css",
+              "RelativeToolTip": "Styles\\site.css",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwFEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-10T17:12:12.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Main.Master",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Main.Master",
+              "RelativeDocumentMoniker": "Main.Master",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Main.Master",
+              "RelativeToolTip": "Main.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-10T17:14:26.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "common.js",
+              "DocumentMoniker": "C:\\LAB5\\KrutyyShtopor\\Scripts\\common.js",
+              "RelativeDocumentMoniker": "Scripts\\common.js",
+              "ToolTip": "C:\\LAB5\\KrutyyShtopor\\Scripts\\common.js",
+              "RelativeToolTip": "Scripts\\common.js",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-10T17:12:52.27Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
